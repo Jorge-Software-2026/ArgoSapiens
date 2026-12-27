@@ -1,0 +1,57 @@
+{
+  "id": "oratoria",
+  "nombre_display": "Observación de oratoria y discurso",
+  "descripcion": "Evaluación de la técnica de oratoria y del material de apoyo utilizado en un discurso académico, comercial o motivacional.",
+  "duracion_recomendada_min": "10-15",
+  "terminologia": {
+    "tipo_evento": "discurso",
+    "actor": "orador",
+    "verbo_observar": "un discurso",
+    "audiencia": "audiencia"
+  },
+  "nivel_recomendado": "estandar",
+  "preguntas_contexto": [
+    {
+      "campo": "nombre_orador",
+      "pregunta": "Nombre completo del orador",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "institucion",
+      "pregunta": "Institución u organización (opcional)",
+      "obligatorio": false,
+      "tipo": "texto"
+    },
+    {
+      "campo": "tipo_discurso",
+      "pregunta": "Tipo de discurso (Académico / Comercial / Motivacional / Político / Informativo / Otro)",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "publico_objetivo",
+      "pregunta": "Público objetivo (ej: estudiantes universitarios, ejecutivos, público general)",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "tema_discurso",
+      "pregunta": "Tema o título del discurso",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "duracion_estimada",
+      "pregunta": "Duración estimada del discurso en minutos",
+      "obligatorio": false,
+      "tipo": "texto"
+    },
+    {
+      "campo": "descripcion_discurso",
+      "pregunta": "Descripción breve del contexto y objetivo del discurso",
+      "obligatorio": false,
+      "tipo": "texto_largo"
+    }
+  ]
+}

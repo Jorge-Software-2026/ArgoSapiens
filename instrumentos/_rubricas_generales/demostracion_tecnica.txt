@@ -1,0 +1,140 @@
+RÚBRICA: Demostración técnica o práctica (general)
+
+═══════════════════════════════════════════════════════════════
+NOTA: Rúbrica genérica para análisis libre.
+Apta para tutoriales, demostraciones de producto, capacitaciones
+prácticas, talleres técnicos y procedimientos paso a paso.
+
+Esta es una rúbrica PLACEHOLDER inicial. Personalízala según
+el caso específico que vayas a evaluar.
+═══════════════════════════════════════════════════════════════
+
+═══════════════════════════════════════════════════════════════
+ÁREAS GENERALES
+═══════════════════════════════════════════════════════════════
+
+ÁREA 1: Preparación y materiales
+DESCRIPCIÓN: Evalúa la organización previa y los recursos utilizados.
+
+ÁREA 2: Ejecución de la demostración
+DESCRIPCIÓN: Evalúa cómo se realiza el procedimiento, paso a paso.
+
+ÁREA 3: Verificación de comprensión
+DESCRIPCIÓN: Evalúa cómo se asegura de que la audiencia comprendió.
+
+
+═══════════════════════════════════════════════════════════════
+ITEMS POR ÁREA
+═══════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────
+ÁREA 1: Preparación y materiales
+─────────────────────────────────────────────
+
+ITEM 1.1: Disponibilidad de materiales
+DESCRIPCIÓN: Cuenta con todos los materiales o herramientas necesarias.
+
+ITEM 1.2: Organización del espacio
+DESCRIPCIÓN: El espacio está preparado para que la demostración sea visible y comprensible.
+
+ITEM 1.3: Conocimiento del proceso
+DESCRIPCIÓN: Domina los pasos y el contenido que va a demostrar.
+
+
+─────────────────────────────────────────────
+ÁREA 2: Ejecución de la demostración
+─────────────────────────────────────────────
+
+ITEM 2.1: Secuencia lógica
+DESCRIPCIÓN: Sigue una secuencia ordenada y comprensible para quien observa.
+
+ITEM 2.2: Explicación verbal acompañante
+DESCRIPCIÓN: Verbaliza lo que hace, explica el porqué y los puntos clave.
+
+ITEM 2.3: Manejo de imprevistos
+DESCRIPCIÓN: Si surge un problema, lo resuelve con calma o lo aprovecha como aprendizaje.
+
+
+─────────────────────────────────────────────
+ÁREA 3: Verificación de comprensión
+─────────────────────────────────────────────
+
+ITEM 3.1: Pausas para preguntas
+DESCRIPCIÓN: Da espacio para que la audiencia pregunte o aclare dudas.
+
+ITEM 3.2: Reforzamiento de puntos clave
+DESCRIPCIÓN: Identifica y enfatiza los aspectos más críticos del procedimiento.
+
+ITEM 3.3: Práctica guiada o repetición
+DESCRIPCIÓN: Cuando aplica, invita a quien aprende a repetir o practicar bajo supervisión.
+
+
+═══════════════════════════════════════════════════════════════
+NIVELES DE DOMINIO POR ITEM
+═══════════════════════════════════════════════════════════════
+
+NIVELES: 1=Inicial | 2=Básico | 3=Competente | 4=Experto
+
+
+─── ITEM 1.1: Disponibilidad de materiales ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Experto): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 1.2: Organización del espacio ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Experto): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 1.3: Conocimiento del proceso ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Experto): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.1: Secuencia lógica ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Experto): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.2: Explicación verbal acompañante ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Experto): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.3: Manejo de imprevistos ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Experto): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.1: Pausas para preguntas ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Experto): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.2: Reforzamiento de puntos clave ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Experto): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.3: Práctica guiada o repetición ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Experto): Desempeño sobresaliente y modélico.
+

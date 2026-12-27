@@ -1,0 +1,57 @@
+{
+  "id": "observacion_clase",
+  "nombre_display": "Observación de la práctica docente",
+  "descripcion": "Análisis de videos de clases reales para evaluar prácticas pedagógicas del docente en el aula.",
+  "duracion_recomendada_min": "20-60",
+  "terminologia": {
+    "tipo_evento": "clase",
+    "actor": "docente",
+    "verbo_observar": "una clase",
+    "audiencia": "estudiantes"
+  },
+  "nivel_recomendado": "estandar",
+  "preguntas_contexto": [
+    {
+      "campo": "nombre_docente",
+      "pregunta": "Nombre completo del docente",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "institucion",
+      "pregunta": "Institución educativa",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "nivel_educativo",
+      "pregunta": "Nivel educativo (ej: Primaria, Secundaria, Universidad)",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "grado_grupo",
+      "pregunta": "Grado y grupo (ej: 3° B, Semestre 2)",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "materia",
+      "pregunta": "Materia o asignatura",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "tema_clase",
+      "pregunta": "Tema específico de la clase (ej: Coordenadas cartesianas)",
+      "obligatorio": false,
+      "tipo": "texto"
+    },
+    {
+      "campo": "descripcion_clase",
+      "pregunta": "Descripción breve de lo que ocurrió en la clase",
+      "obligatorio": false,
+      "tipo": "texto_largo"
+    }
+  ]
+}

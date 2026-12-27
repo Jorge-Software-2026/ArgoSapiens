@@ -1,0 +1,52 @@
+{
+  "id": "libre",
+  "nombre_display": "Análisis libre",
+  "descripcion": "Análisis personalizable para cualquier tipo de evento o contexto. Tú defines qué se evalúa y bajo qué criterios.",
+  "duracion_recomendada_min": "5-30",
+  "nivel_recomendado": "estandar",
+  "es_modulo_libre": true,
+  "preguntas_contexto": [
+    {
+      "campo": "tipo_evento",
+      "pregunta": "Tipo de evento a analizar (ej: sesión de terapia, presentación corporativa, clase de yoga)",
+      "obligatorio": true,
+      "tipo": "texto",
+      "placeholder": "Ej: sesión de terapia cognitivo-conductual"
+    },
+    {
+      "campo": "rol_evaluado",
+      "pregunta": "Rol o función de la persona evaluada (ej: terapeuta, presentador, instructor)",
+      "obligatorio": true,
+      "tipo": "texto",
+      "placeholder": "Ej: terapeuta"
+    },
+    {
+      "campo": "participantes",
+      "pregunta": "Otros participantes presentes (audiencia, paciente, alumnos, etc.)",
+      "obligatorio": false,
+      "tipo": "texto",
+      "placeholder": "Ej: paciente adulto en consulta individual"
+    },
+    {
+      "campo": "foco_analisis",
+      "pregunta": "¿En qué aspectos del evento quieres enfocar el análisis?",
+      "obligatorio": true,
+      "tipo": "texto_largo",
+      "placeholder": "Ej: técnicas de escucha activa, intervenciones terapéuticas, manejo del silencio"
+    },
+    {
+      "campo": "objetivo_evaluacion",
+      "pregunta": "¿Qué objetivo tiene esta evaluación?",
+      "obligatorio": false,
+      "tipo": "texto_largo",
+      "placeholder": "Ej: identificar fortalezas y áreas de mejora en la práctica clínica"
+    },
+    {
+      "campo": "contexto_adicional",
+      "pregunta": "Contexto adicional relevante (institucional, profesional, situacional)",
+      "obligatorio": false,
+      "tipo": "texto_largo",
+      "placeholder": "Ej: terapeuta con 3 años de experiencia, sesión grabada con consentimiento del paciente"
+    }
+  ]
+}

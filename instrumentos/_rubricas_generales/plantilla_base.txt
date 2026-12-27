@@ -1,0 +1,141 @@
+RÚBRICA: Plantilla base (rúbrica vacía)
+
+═══════════════════════════════════════════════════════════════
+NOTA: Rúbrica genérica para análisis libre.
+Plantilla mínima con estructura genérica para que la personalices
+desde cero según tu caso específico. Modifica los nombres de áreas,
+ítems y descripciones para que se ajusten a lo que quieres evaluar.
+
+Esta es una rúbrica PLACEHOLDER inicial. Personalízala según
+el caso específico que vayas a evaluar.
+═══════════════════════════════════════════════════════════════
+
+═══════════════════════════════════════════════════════════════
+ÁREAS GENERALES
+═══════════════════════════════════════════════════════════════
+
+ÁREA 1: Área 1 — Personaliza este nombre
+DESCRIPCIÓN: Describe aquí lo que evalúa esta área.
+
+ÁREA 2: Área 2 — Personaliza este nombre
+DESCRIPCIÓN: Describe aquí lo que evalúa esta área.
+
+ÁREA 3: Área 3 — Personaliza este nombre
+DESCRIPCIÓN: Describe aquí lo que evalúa esta área.
+
+
+═══════════════════════════════════════════════════════════════
+ITEMS POR ÁREA
+═══════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────
+ÁREA 1: Área 1 — Personaliza este nombre
+─────────────────────────────────────────────
+
+ITEM 1.1: Item 1.1 — Personaliza
+DESCRIPCIÓN: Describe aquí qué evalúa este ítem.
+
+ITEM 1.2: Item 1.2 — Personaliza
+DESCRIPCIÓN: Describe aquí qué evalúa este ítem.
+
+ITEM 1.3: Item 1.3 — Personaliza
+DESCRIPCIÓN: Describe aquí qué evalúa este ítem.
+
+
+─────────────────────────────────────────────
+ÁREA 2: Área 2 — Personaliza este nombre
+─────────────────────────────────────────────
+
+ITEM 2.1: Item 2.1 — Personaliza
+DESCRIPCIÓN: Describe aquí qué evalúa este ítem.
+
+ITEM 2.2: Item 2.2 — Personaliza
+DESCRIPCIÓN: Describe aquí qué evalúa este ítem.
+
+ITEM 2.3: Item 2.3 — Personaliza
+DESCRIPCIÓN: Describe aquí qué evalúa este ítem.
+
+
+─────────────────────────────────────────────
+ÁREA 3: Área 3 — Personaliza este nombre
+─────────────────────────────────────────────
+
+ITEM 3.1: Item 3.1 — Personaliza
+DESCRIPCIÓN: Describe aquí qué evalúa este ítem.
+
+ITEM 3.2: Item 3.2 — Personaliza
+DESCRIPCIÓN: Describe aquí qué evalúa este ítem.
+
+ITEM 3.3: Item 3.3 — Personaliza
+DESCRIPCIÓN: Describe aquí qué evalúa este ítem.
+
+
+═══════════════════════════════════════════════════════════════
+NIVELES DE DOMINIO POR ITEM
+═══════════════════════════════════════════════════════════════
+
+NIVELES: 1=Bajo | 2=Medio | 3=Alto | 4=Sobresaliente
+
+
+─── ITEM 1.1: Item 1.1 — Personaliza ───
+NIVEL 1 (Bajo): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Medio): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Alto): Desempeño sólido y consistente.
+NIVEL 4 (Sobresaliente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 1.2: Item 1.2 — Personaliza ───
+NIVEL 1 (Bajo): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Medio): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Alto): Desempeño sólido y consistente.
+NIVEL 4 (Sobresaliente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 1.3: Item 1.3 — Personaliza ───
+NIVEL 1 (Bajo): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Medio): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Alto): Desempeño sólido y consistente.
+NIVEL 4 (Sobresaliente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.1: Item 2.1 — Personaliza ───
+NIVEL 1 (Bajo): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Medio): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Alto): Desempeño sólido y consistente.
+NIVEL 4 (Sobresaliente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.2: Item 2.2 — Personaliza ───
+NIVEL 1 (Bajo): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Medio): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Alto): Desempeño sólido y consistente.
+NIVEL 4 (Sobresaliente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.3: Item 2.3 — Personaliza ───
+NIVEL 1 (Bajo): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Medio): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Alto): Desempeño sólido y consistente.
+NIVEL 4 (Sobresaliente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.1: Item 3.1 — Personaliza ───
+NIVEL 1 (Bajo): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Medio): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Alto): Desempeño sólido y consistente.
+NIVEL 4 (Sobresaliente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.2: Item 3.2 — Personaliza ───
+NIVEL 1 (Bajo): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Medio): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Alto): Desempeño sólido y consistente.
+NIVEL 4 (Sobresaliente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.3: Item 3.3 — Personaliza ───
+NIVEL 1 (Bajo): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Medio): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Alto): Desempeño sólido y consistente.
+NIVEL 4 (Sobresaliente): Desempeño sobresaliente y modélico.
+

@@ -1,0 +1,57 @@
+{
+  "id": "entrevista_clinica",
+  "nombre_display": "Observación de entrevista clínica",
+  "descripcion": "Evaluación de habilidades y competencias de profesionales o estudiantes de medicina durante una entrevista clínica real o simulada.",
+  "duracion_recomendada_min": "10-15",
+  "terminologia": {
+    "tipo_evento": "entrevista clínica",
+    "actor": "profesional",
+    "verbo_observar": "una entrevista clínica",
+    "audiencia": "paciente"
+  },
+  "nivel_recomendado": "alto",
+  "preguntas_contexto": [
+    {
+      "campo": "nombre_profesional",
+      "pregunta": "Nombre completo del profesional o estudiante evaluado",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "institucion",
+      "pregunta": "Institución (hospital, universidad, clínica)",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "especialidad",
+      "pregunta": "Especialidad o área médica (ej: Medicina interna, Pediatría)",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "nivel_formacion",
+      "pregunta": "Nivel de formación (ej: Estudiante 4° año, Residente R2, Especialista)",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "tipo_entrevista",
+      "pregunta": "Tipo de entrevista (Real / Simulada con paciente estandarizado / OSCE)",
+      "obligatorio": true,
+      "tipo": "texto"
+    },
+    {
+      "campo": "motivo_consulta",
+      "pregunta": "Motivo de consulta o caso clínico abordado",
+      "obligatorio": false,
+      "tipo": "texto"
+    },
+    {
+      "campo": "descripcion_entrevista",
+      "pregunta": "Descripción breve del contexto de la entrevista",
+      "obligatorio": false,
+      "tipo": "texto_largo"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+RÚBRICA: Entrevista Asistente de fiscalía Zoom
+
+===============================================================
+ÁREAS GENERALES
+===============================================================
+
+ÁREA 1: Comunicación verbal
+DESCRIPCIÓN: Calidad y claridad del lenguaje utilizado durante la entrevista.
+
+ÁREA 2: Interacción no verbal
+DESCRIPCIÓN: Expresividad, postura corporal y contacto visual durante el diálogo
+
+
+===============================================================
+ITEMS POR ÁREA
+===============================================================
+
+---------------------------------------------
+ÁREA 1: Comunicación verbal
+---------------------------------------------
+
+ITEM 1.1: Claridad del mensaje
+DESCRIPCIÓN: Evaluación de la claridad y precisión con que el entrevistado expresa sus ideas y respuestas.
+
+ITEM 1.2: Uso adecuado del lenguaje jurídico
+DESCRIPCIÓN: Evaluación de la capacidad para utilizar un vocabulario apropiado y correcto en el contexto legal y judicial.
+
+ITEM 1.3: Fluidez y coherencia
+DESCRIPCIÓN: Evaluación de la fluidez con que se articulan las ideas y la coherencia entre respuestas.
+
+ITEM 1.4: Adaptabilidad al tono formal
+DESCRIPCIÓN: Evaluación de la capacidad para mantener un tono adecuado y profesional durante toda la entrevista.
+
+
+---------------------------------------------
+ÁREA 2: Interacción no verbal
+---------------------------------------------
+
+ITEM 2.1: Contacto visual
+DESCRIPCIÓN: La cantidad y duración del contacto visual con el entrevistador durante la conversación
+
+ITEM 2.2: Postura corporal
+DESCRIPCIÓN: La postura adoptada por el aspirante, incluyendo si mantiene una posición erguida o se muestra relajado en la silla
+
+ITEM 2.3: Fluidez en la interacción
+DESCRIPCIÓN: Evalúa la capacidad del entrevistado para mantener una conversación fluida y coherente sin interrupciones innecesarias o silencios prolongados.
+
+ITEM 2.4: Movimientos de manos
+DESCRIPCIÓN: Los gestos y movimientos de las manos mientras el aspirante responde a las preguntas, si utilizan estos para enfatizar puntos importantes
+
+
+===============================================================
+NIVELES DE DOMINIO POR ITEM
+===============================================================
+
+NIVELES: 1=Inicial | 2=Básico | 3=Competente | 4=Destacado
+
+
+--- ITEM 1.1: Claridad del mensaje ---
+NIVEL 1 (Inicial): El entrevistado tiene dificultades para formular sus ideas de manera clara y precisa, a menudo resultando en respuestas confusas o incoherentes.
+NIVEL 2 (Básico): El entrevistado intenta expresar sus ideas con claridad pero frecuentemente comete errores gramaticales o de lógica, lo que dificulta la comprensión de su mensaje.
+NIVEL 3 (Competente): El entrevistado mantiene una comunicación clara y precisa, aunque puede tener algunos momentos donde se pierde el hilo del tema o comete errores menores en la gramática.
+NIVEL 4 (Destacado): El entrevistado comunica sus ideas con gran claridad y precisión, utilizando un lenguaje fluido y coherente que facilita la comprensión de su mensaje sin errores significativos en la gramática o el contenido
+
+
+--- ITEM 1.2: Uso adecuado del lenguaje jurídico ---
+NIVEL 1 (Inicial): Utiliza un lenguaje jurídico básico pero incierto, con frecuentes errores gramaticales y ortográficos.
+NIVEL 2 (Básico): Puede usar términos legales simples de manera correcta, aunque hay momentos en que el uso del lenguaje jurídico es inapropiado o confuso.
+NIVEL 3 (Competente): Muestra una comprensión adecuada y correcta del vocabulario jurídico, utilizando términos legales de manera apropiada en la mayoría de las respuestas.
+NIVEL 4 (Destacado): Demuestra un dominio excepcional del lenguaje jurídico, utilizando una variedad de términos y frases legales con precisión y claridad en todas sus respuestas.
+
+
+--- ITEM 1.3: Fluidez y coherencia ---
+NIVEL 1 (Inicial): El entrevistado presenta dificultades para articular sus ideas y muestra poca coherencia entre respuestas.
+NIVEL 2 (Básico): El entrevistado tiene problemas para fluir con naturalidad en la conversación, pero logra mantener una cierta coherencia entre las respuestas.
+NIVEL 3 (Competente): El entrevistado muestra una buena fluidez y coherencia en sus respuestas, aunque ocasionalmente puede interrumpirse o desviarse del tema.
+NIVEL 4 (Destacado): El entrevistado se expresa con gran fluidez y coherencia, manteniendo una conversación fluida y clara sin interrupciones ni desvíos innecesarios de tema.
+
+
+--- ITEM 1.4: Adaptabilidad al tono formal ---
+NIVEL 1 (Inicial): El entrevistado usa un tono informal y casual, intercalando frases coloquiales que no son apropiadas para una entrevista formal.
+NIVEL 2 (Básico): El entrevistado mantiene un tono generalmente adecuado pero a veces se desvía hacia el informal, especialmente en momentos de relajación o desconexión.
+NIVEL 3 (Competente): El entrevistado mantiene un tono formal y profesional durante la mayor parte del tiempo, aunque ocasionalmente puede caer en lenguaje más informal.
+NIVEL 4 (Destacado): El entrevistado mantiene consistentemente un tono formal y profesional, adaptándose a situaciones formales sin perder la naturalidad y respetando siempre el contexto de la entrevista de trabajo.
+
+
+--- ITEM 2.1: Contacto visual ---
+NIVEL 1 (Inicial): El entrevistado evita el contacto visual, mirando frecuentemente hacia abajo o a los lados.
+NIVEL 2 (Básico): El entrevistado mantiene un contacto visual ocasional pero inconstante, interrumpiendo la conversación con miradas fugaces.
+NIVEL 3 (Competente): El entrevistado mantiene un contacto visual adecuado, aproximadamente el 60% del tiempo, evitando mirar fijamente al entrevistador y manteniendo una expresión natural.
+NIVEL 4 (Destacado): El entrevistado mantiene un contacto visual constante y fluido durante la mayor parte de la conversación, mostrando interés genuino y confianza en sí mismo
+
+
+--- ITEM 2.2: Postura corporal ---
+NIVEL 1 (Inicial): El aspirante se muestra incómodo y con postura desordenada, inclinándose hacia adelante o hacia atrás en la silla de manera inestable.
+NIVEL 2 (Básico): El aspirante mantiene una postura básica pero no muy erguida, con las piernas cruzadas y los hombros ligeramente relajados.
+NIVEL 3 (Competente): El aspirante muestra una postura más erguida y controlada, manteniendo la espalda recta y los pies firmemente en el suelo, aunque puede haber pequeñas variaciones en la posición.
+NIVEL 4 (Destacado): El aspirante mantiene una postura erguida y firme durante todo el tiempo de la entrevista, con las piernas ligeramente separadas y los hombros relajados pero firmes, transmitiendo confianza y atención al interlocutor.
+
+
+--- ITEM 2.3: Fluidez en la interacción ---
+NIVEL 1 (Inicial): El entrevistado presenta frecuentes interrupciones en la conversación de los entrevistadores y silencios largos que rompen el flujo natural del diálogo.
+NIVEL 2 (Básico): El entrevistado mantiene un diálogo moderadamente fluido pero tiene algunos momentos donde interrumpe a los entrevistadores o se queda en silencio por cortos periodos de tiempo.
+NIVEL 3 (Competente): El entrevistado muestra una buena capacidad para escuchar y responder sin interrumpir innecesariamente. Aunque puede haber algunos momentos de pausa breve, mantiene un flujo generalmente fluido de la conversación.
+NIVEL 4 (Destacado): El entrevistado demuestra una excelente habilidad para mantener una interacción fluida y coherente. Evita interrupciones innecesarias y mantiene un diálogo constante sin silencios prolongados o pausas innecesarias, demostrando alta competencia en la comunicación efectiva.
+
+
+--- ITEM 2.4: Movimientos de manos ---
+NIVEL 1 (Inicial): El aspirante no utiliza movimientos de manos al responder las preguntas o solo realiza movimientos muy limitados y poco significativos.
+NIVEL 2 (Básico): El aspirante utiliza movimientos de manos ocasionalmente para enfatizar puntos importantes, pero estos son generalmente simples y no se asocian con la respuesta en cuestión.
+NIVEL 3 (Competente): El aspirante utiliza movimientos de manos de manera apropiada para enfatizar puntos relevantes durante las respuestas, manteniendo una coherencia entre los gestos y el contenido de la conversación.
+NIVEL 4 (Destacado): El aspirante utiliza movimientos de manos con gran efectividad y precisión para enfatizar puntos importantes, complementando perfectamente su discurso y manteniendo una expresividad natural que aporta claridad y confianza en sus respuestas.
+

@@ -1,0 +1,209 @@
+RÚBRICA: Video ensayo de obras literarias-cinematográficas
+
+===============================================================
+ÁREAS GENERALES
+===============================================================
+
+ÁREA 1: Estructura lógica
+DESCRIPCIÓN: La coherencia y claridad con que se desarrolla el video ensayo, incluyendo la transición entre ideas y segmentos.
+
+ÁREA 2: Uso de imágenes
+DESCRIPCIÓN: La relevancia y calidad de las imágenes utilizadas para ilustrar los puntos clave del ensayo.
+
+ÁREA 3: Interpretación del texto
+DESCRIPCIÓN: La precisión y profundidad con que se analiza el contenido de la novela, reflejando una comprensión adecuada de la obra.
+
+ÁREA 4: Presentación visual
+DESCRIPCIÓN: El aspecto estético del video, incluyendo la calidad de imagen, iluminación y diseño gráfico utilizado para mejorar la experiencia visual.
+
+
+===============================================================
+ITEMS POR ÁREA
+===============================================================
+
+---------------------------------------------
+ÁREA 1: Estructura lógica
+---------------------------------------------
+
+ITEM 1.1: Transición fluida
+DESCRIPCIÓN: La facilidad con que se realizan las transiciones entre los diferentes segmentos del video ensayo.
+
+ITEM 1.2: Coherencia argumental
+DESCRIPCIÓN: La cohesión y lógica en la presentación de ideas, asegurando que el argumento fluya de manera natural.
+
+ITEM 1.3: Organización cronológica
+DESCRIPCIÓN: La adecuada disposición del material según el orden temporal de los eventos descritos en la novela.
+
+ITEM 1.4: Conectores apropiados
+DESCRIPCIÓN: El uso efectivo de conectores y palabras clave para vincular ideas y segmentos entre sí, garantizando una estructura lógica.
+
+
+---------------------------------------------
+ÁREA 2: Uso de imágenes
+---------------------------------------------
+
+ITEM 2.1: Relevancia de las imágenes
+DESCRIPCIÓN: La pertinencia y relevancia de las imágenes utilizadas para ilustrar los puntos clave del ensayo.
+
+ITEM 2.2: Calidad visual
+DESCRIPCIÓN: La calidad técnica de las imágenes, incluyendo nitidez, contraste y claridad.
+
+ITEM 2.3: Conexión con el texto
+DESCRIPCIÓN: La capacidad de las imágenes para complementar y aclarar la interpretación del texto en el ensayo.
+
+ITEM 2.4: Consistencia visual
+DESCRIPCIÓN: La coherencia y consistencia estética entre las diferentes imágenes utilizadas en el video ensayo.
+
+
+---------------------------------------------
+ÁREA 3: Interpretación del texto
+---------------------------------------------
+
+ITEM 3.1: Claridad del análisis
+DESCRIPCIÓN: La precisión y coherencia con que se explica el contenido de la novela, reflejando una comprensión adecuada de las intenciones del autor.
+
+ITEM 3.2: Profundidad del análisis
+DESCRIPCIÓN: El grado en que se exploran temas subyacentes o aspectos complejos de la obra, mostrando un entendimiento más allá de lo superficial.
+
+ITEM 3.3: Conexión entre el texto y el video
+DESCRIPCIÓN: La relevancia y pertinencia de los puntos analizados en relación con las imágenes y elementos visuales presentados en el ensayo.
+
+ITEM 3.4: Uso de citas literales
+DESCRIPCIÓN: El uso adecuado y significativo de fragmentos del texto original para respaldar o ilustrar los argumentos presentados en el video ensayo.
+
+
+---------------------------------------------
+ÁREA 4: Presentación visual
+---------------------------------------------
+
+ITEM 4.1: Calidad de la imagen
+DESCRIPCIÓN: La nitidez y claridad del video, incluyendo el contraste y el brillo.
+
+ITEM 4.2: Iluminación adecuada
+DESCRIPCIÓN: La correcta iluminación que no distorsiona ni desvanece los detalles importantes en pantalla.
+
+ITEM 4.3: Diseño gráfico coherente
+DESCRIPCIÓN: El uso de elementos visuales que complementan la narrativa y refuerzan el tema de la novela.
+
+ITEM 4.4: Estética general
+DESCRIPCIÓN: La armonía entre los colores, la composición y los efectos visuales utilizados en el video ensayo.
+
+
+===============================================================
+NIVELES DE DOMINIO POR ITEM
+===============================================================
+
+NIVELES: 1=Inicial | 2=Básico | 3=Competente | 4=Destacado
+
+
+--- ITEM 1.1: Transición fluida ---
+NIVEL 1 (Inicial): Las transiciones son poco claras y frecuentemente abruptas, lo que dificulta seguir la secuencia del video ensayo.
+NIVEL 2 (Básico): Se presentan transiciones básicas pero con algunas dificultades en su ejecución, lo que ocasionalmente interrumpe el flujo de la narración.
+NIVEL 3 (Competente): Las transiciones son fluidas y coherentes, permitiendo una comprensión clara del video ensayo. Sin embargo, hay momentos donde se podría mejorar la variedad en las técnicas utilizadas.
+NIVEL 4 (Destacado): Se emplean transiciones innovadoras y fluidas que no solo mantienen el ritmo sino que también acentúan los puntos clave del video ensayo. La coherencia entre segmentos es excepcionalmente alta.
+
+
+--- ITEM 1.2: Coherencia argumental ---
+NIVEL 1 (Inicial): El video ensayo presenta ideas sin una clara conexión entre ellas, lo que resulta en un argumento confuso y desordenado.
+NIVEL 2 (Básico): Se intenta presentar una estructura lógica pero las transiciones son poco fluidas y hay brechas en la coherencia del argumento.
+NIVEL 3 (Competente): El video ensayo muestra un esfuerzo por organizar ideas de manera lógica con transiciones adecuadas, aunque algunas conexiones entre las ideas podrían mejorar.
+NIVEL 4 (Destacado): El video ensayo presenta una estructura argumental clara y coherente, con transiciones fluidas que permiten un seguimiento natural del argumento y una comprensión completa de las intenciones del autor.
+
+
+--- ITEM 1.3: Organización cronológica ---
+NIVEL 1 (Inicial): El video no muestra una secuencia clara de los eventos temporales de la novela; los momentos se presentan de manera desordenada o sin conexión lógica.
+NIVEL 2 (Básico): Se intenta mostrar el orden temporal de los eventos, pero hay confusiones o saltos en la narración que dificultan la comprensión del desarrollo de la trama.
+NIVEL 3 (Competente): El video presenta una secuencia lógica de los eventos temporales, aunque puede haber algunos momentos donde el flujo no es perfectamente claro o coherente.
+NIVEL 4 (Destacado): La organización cronológica del video es clara y fluida, mostrando una secuencia lógica de los eventos que refleja fielmente la trama de la novela. Las transiciones entre escenas son naturales y ayudan a mantener el interés del espectador en el desarrollo de la historia.
+
+
+--- ITEM 1.4: Conectores apropiados ---
+NIVEL 1 (Inicial): El video ensayo carece de conectores y palabras clave que vinculen ideas y segmentos entre sí, resultando en una estructura lógica incoherente.
+NIVEL 2 (Básico): Se utilizan algunos conectores básicos para unir ideas, pero la transición entre segmentos es poco clara y lógica.
+NIVEL 3 (Competente): El uso de conectores y palabras clave es adecuado para vincular ideas y segmentos, aunque hay momentos en que la estructura podría mejorar con mayor coherencia.
+NIVEL 4 (Destacado): El video ensayo muestra un uso efectivo y fluido de conectores y palabras clave que garantizan una estructura lógica clara y ordenada, facilitando la comprensión del análisis de la novela.
+
+
+--- ITEM 2.1: Relevancia de las imágenes ---
+NIVEL 1 (Inicial): Las imágenes son escasas y no están relacionadas con el contenido del ensayo, lo que dificulta la comprensión de los puntos clave.
+NIVEL 2 (Básico): Se utilizan algunas imágenes que intentan ilustrar los puntos clave, pero son poco relevantes y no contribuyen significativamente a la comprensión del ensayo.
+NIVEL 3 (Competente): Las imágenes están relacionadas con el contenido del ensayo y ayudan a ilustrar algunos puntos clave, aunque pueden ser insuficientes para cubrir todos los aspectos analizados.
+NIVEL 4 (Destacado): Las imágenes son pertinentes, relevantes y de alta calidad, contribuyendo significativamente a la comprensión del ensayo. Están bien integradas con el contenido y ayudan a ilustrar todos los aspectos analizados de manera efectiva.
+
+
+--- ITEM 2.2: Calidad visual ---
+NIVEL 1 (Inicial): Las imágenes son borrosas y desenfocadas, con poca nitidez y contrastes insuficientes.
+NIVEL 2 (Básico): Se presentan imágenes de calidad aceptable con nitidez suficiente y un contraste básico, pero pueden haber algunos problemas técnicos visibles.
+NIVEL 3 (Competente): Las imágenes son claras y nítidas, con un buen contraste que ayuda a destacar los elementos importantes del video. La calidad técnica es adecuada para transmitir la información necesaria.
+NIVEL 4 (Destacado): Se utilizan imágenes de alta calidad con gran nitidez y contrastes óptimos. Las imágenes son perfectas para acompañar el contenido del video ensayo, mejorando significativamente su comprensión y reflexión sobre la novela.
+
+
+--- ITEM 2.3: Conexión con el texto ---
+NIVEL 1 (Inicial): Las imágenes no están presentes o son irrelevantes al texto del ensayo.
+NIVEL 2 (Básico): Se incluyen imágenes que son básicamente relevantes pero no complementan eficazmente la interpretación del texto.
+NIVEL 3 (Competente): Las imágenes están presentes y ayudan a ilustrar el contenido del ensayo, aunque pueden ser un poco genéricas o no estar perfectamente alineadas con el texto.
+NIVEL 4 (Destacado): Las imágenes son esenciales para la comprensión del ensayo y están perfectamente alineadas con el contenido, complementando de manera efectiva la interpretación del texto y aportando un valor adicional a la reflexión sobre la novela.
+
+
+--- ITEM 2.4: Consistencia visual ---
+NIVEL 1 (Inicial): Se utilizan imágenes que no están relacionadas con el contenido del video ensayo, lo cual resulta en una falta de coherencia visual.
+NIVEL 2 (Básico): Las imágenes son relevantes al tema, pero la transición entre ellas es abrupta y no se logra un flujo visual fluido.
+NIVEL 3 (Competente): Se observa una coherencia en las imágenes utilizadas, que acompañan de manera adecuada el contenido del video ensayo. Las transiciones son suaves y ayudan a mantener la atención del espectador.
+NIVEL 4 (Destacado): Las imágenes no solo son relevantes y coherentes con el contenido, sino que también se utilizan de manera creativa para ilustrar puntos clave. La transición entre ellas es fluida y mejora significativamente la comprensión del video ensayo, logrando un alto nivel de engagement visual.
+
+
+--- ITEM 3.1: Claridad del análisis ---
+NIVEL 1 (Inicial): El análisis es escaso y no refleja una comprensión clara del contenido de la novela. Las ideas presentadas son confusas e incoherentes.
+NIVEL 2 (Básico): Se intenta explicar el contenido de la novela, pero la coherencia y precisión son limitadas. Hay errores en la comprensión del texto original.
+NIVEL 3 (Competente): El análisis es coherente y refleja una comprensión adecuada del contenido de la novela. Se presentan ideas claras y relevantes sobre las intenciones del autor.
+NIVEL 4 (Destacado): El análisis es preciso, coherente y profundamente reflexivo. Muestra una comprensión excepcional del contenido de la novela y sus intenciones, reflejando un alto nivel de entendimiento crítico y perspicacia
+
+
+--- ITEM 3.2: Profundidad del análisis ---
+NIVEL 1 (Inicial): El video ensayo presenta una explicación básica de la trama sin explorar temas subyacentes o aspectos complejos.
+NIVEL 2 (Básico): Se mencionan brevemente algunos temas subyacentes pero no se profundiza en su análisis ni se relacionan con el texto original.
+NIVEL 3 (Competente): El video ensayo identifica y analiza varios temas subyacentes de la novela, proporcionando una interpretación más profunda que refleja un entendimiento del texto.
+NIVEL 4 (Destacado): Se realiza un análisis detallado y crítico de los temas subyacentes, mostrando una comprensión profunda y original del texto, con conexiones claras a la obra original y al contexto literario
+
+
+--- ITEM 3.3: Conexión entre el texto y el video ---
+NIVEL 1 (Inicial): El video ensayo no muestra una conexión clara entre el texto y las imágenes presentadas; los puntos analizados en la novela no se relacionan con los elementos visuales mostrados.
+NIVEL 2 (Básico): Se intenta establecer algunas conexiones entre el texto y las imágenes, pero estas son散漫且不连贯，缺乏逻辑性。
+NIVEL 3 (Competente): Las conexiones entre el texto y las imágenes se hacen de manera más coherente; los puntos analizados en la novela se relacionan con los elementos visuales presentados de forma lógica y ordenada.
+NIVEL 4 (Destacado): Las conexiones entre el texto y las imágenes son profundas y significativas; el video ensayo demuestra una comprensión profunda del texto y utiliza imágenes que refuerzan eficazmente la interpretación presentada en cada punto analizado.
+
+
+--- ITEM 3.4: Uso de citas literales ---
+NIVEL 1 (Inicial): El video ensayo carece de citas literales o las que existen son irrelevantes y no contribuyen al argumento presentado.
+NIVEL 2 (Básico): Se incluyen citas literales en el video ensayo pero estas son escasas y suelen ser cortas, sin una relación clara con los puntos argumentativos expuestos.
+NIVEL 3 (Competente): El video ensayo presenta citas literales que son relevantes para respaldar los argumentos presentados. Las citas son suficientemente largas y se explican brevemente su relación con el tema.
+NIVEL 4 (Destacado): Las citas literales en el video ensayo son bien seleccionadas, relevantes y profundamente analizadas para respaldar los argumentos. Se integran de manera fluida y complementan la narrativa visual del ensayo con precisión y efectividad.
+
+
+--- ITEM 4.1: Calidad de la imagen ---
+NIVEL 1 (Inicial): La imagen es borrosa y desenfocada, con poca nitidez y contrastes insuficientes.
+NIVEL 2 (Básico): La imagen tiene una calidad aceptable pero presenta problemas de claridad y contrastes moderadamente bajos.
+NIVEL 3 (Competente): La imagen es clara con un buen contraste y brillo, permitiendo una visualización fluida del contenido.
+NIVEL 4 (Destacado): La imagen es de alta calidad, presentando una nitidez excepcional, contrastes óptimos y un brillo que resalta los detalles sin sobrecargar la visión
+
+
+--- ITEM 4.2: Iluminación adecuada ---
+NIVEL 1 (Inicial): La iluminación es inconstante y a menudo distorsiona o desvanece detalles importantes en la pantalla.
+NIVEL 2 (Básico): Se intenta mantener una iluminación adecuada pero hay momentos donde los detalles se ven afectados por la falta de consistencia.
+NIVEL 3 (Competente): La iluminación es generalmente correcta y no distorsiona ni desvanece los detalles importantes, aunque puede haber algunas variaciones menores en calidad.
+NIVEL 4 (Destacado): La iluminación es consistente y excelente, nunca distorsiona ni desvanece los detalles importantes, asegurando una presentación visual de alta calidad.
+
+
+--- ITEM 4.3: Diseño gráfico coherente ---
+NIVEL 1 (Inicial): El video carece de diseño gráfico coherente; las imágenes no están relacionadas con la narrativa y el tema de la novela.
+NIVEL 2 (Básico): Se utilizan imágenes que intentan complementar la narrativa pero son poco relevantes o no se integran bien con el tema de la novela.
+NIVEL 3 (Competente): Las imágenes están relacionadas con la narrativa y ayudan a refuerzar el tema de la novela; sin embargo, su uso es limitado y no siempre se integran perfectamente con la estructura del video.
+NIVEL 4 (Destacado): El diseño gráfico es coherente y las imágenes son cruciales para complementar la narrativa y refuerzar el tema de la novela; están bien integradas en la estructura del video y ayudan significativamente a transmitir la intención del autor.
+
+
+--- ITEM 4.4: Estética general ---
+NIVEL 1 (Inicial): El video ensayo presenta colores desiguales y una composición poco armoniosa, con efectos visuales que no se integran correctamente con el contenido.
+NIVEL 2 (Básico): Se utilizan colores básicamente coherentes pero la composición es simple y los efectos visuales son limitados, sin un gran impacto visual.
+NIVEL 3 (Competente): Los colores se combinan de manera más armoniosa y la composición es más estructurada. Los efectos visuales ayudan a ilustrar el contenido pero no superan en calidad o creatividad.
+NIVEL 4 (Destacado): El video ensayo muestra una estética general excepcional con un uso sofisticado de colores, composición y efectos visuales que se integran perfectamente con el contenido. Crea una experiencia visual impactante y atractiva que refuerza la comprensión del texto original.
+

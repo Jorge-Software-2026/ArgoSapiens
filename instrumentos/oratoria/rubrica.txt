@@ -1,0 +1,206 @@
+RÚBRICA: Rúbrica de Observación Oratoria en un Discurso - Arriola Mendoza
+
+═══════════════════════════════════════════════════════════════
+ÁREAS GENERALES
+═══════════════════════════════════════════════════════════════
+
+ÁREA 1: Contenido y Organización
+DESCRIPCIÓN: Esta área evalúa la sustancia del mensaje, la claridad de los objetivos y la secuencia lógica de las ideas presentadas durante el discurso.
+
+ÁREA 2: Lengua y Fluidez
+DESCRIPCIÓN: Se centra en la competencia lingüística del orador, abarcando la riqueza del vocabulario y la continuidad del habla.
+
+ÁREA 3: Voz y Expresión
+DESCRIPCIÓN: Analiza el uso de los recursos vocales para proyectar seguridad y mantener el interés de la audiencia a través de variaciones auditivas.
+
+ÁREA 4: Lenguaje Corporal y Contacto con la Audiencia
+DESCRIPCIÓN: Evalúa la comunicación no verbal, incluyendo el uso del espacio, los gestos y la conexión visual con los presentes.
+
+ÁREA 5: Interacción e Impacto
+DESCRIPCIÓN: Se enfoca en la capacidad del orador para involucrar a la audiencia, persuadirla y cumplir con las restricciones temporales.
+
+
+═══════════════════════════════════════════════════════════════
+ITEMS POR ÁREA
+═══════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────
+ÁREA 1: Contenido y Organización
+─────────────────────────────────────────────
+
+ITEM 1.1: Claridad del tema y objetivo
+DESCRIPCIÓN: Se comprende claramente de qué trata el discurso y cuál es su intención principal.
+
+ITEM 1.2: Estructura
+DESCRIPCIÓN: Presenta una introducción, desarrollo y conclusión definidos, con ideas conectadas lógicamente.
+
+ITEM 1.3: Apoyo y ejemplos
+DESCRIPCIÓN: Utiliza datos, ejemplos o historias pertinentes para fortalecer los argumentos.
+
+
+─────────────────────────────────────────────
+ÁREA 2: Lengua y Fluidez
+─────────────────────────────────────────────
+
+ITEM 2.1: Fluidez
+DESCRIPCIÓN: Mantiene un ritmo adecuado con un uso mínimo de muletillas o pausas dudosas.
+
+ITEM 2.2: Corrección gramatical y léxica
+DESCRIPCIÓN: Emplea estructuras gramaticales y un vocabulario precisos y apropiados al contexto.
+
+ITEM 2.3: Pronunciación e inteligibilidad
+DESCRIPCIÓN: Muestra una entonación y acento que permiten que el mensaje sea fácilmente comprendido.
+
+
+─────────────────────────────────────────────
+ÁREA 3: Voz y Expresión
+─────────────────────────────────────────────
+
+ITEM 3.1: Proyección y volumen
+DESCRIPCIÓN: El discurso se escucha con claridad en todo el espacio sin necesidad de gritar.
+
+ITEM 3.2: Entonación y ritmo
+DESCRIPCIÓN: Varía el tono y la velocidad del habla para enfatizar puntos clave y evitar la monotonía.
+
+ITEM 3.3: Claridad articulatoria
+DESCRIPCIÓN: Articula bien las palabras, facilitando el seguimiento del mensaje.
+
+
+─────────────────────────────────────────────
+ÁREA 4: Lenguaje Corporal y Contacto con la Audiencia
+─────────────────────────────────────────────
+
+ITEM 4.1: Postura y gestos
+DESCRIPCIÓN: Muestra una postura segura y utiliza gestos naturales que complementan el mensaje.
+
+ITEM 4.2: Contacto visual
+DESCRIPCIÓN: Distribuye la mirada entre el público de forma equilibrada en lugar de leer notas.
+
+ITEM 4.3: Expresión facial
+DESCRIPCIÓN: La expresión del rostro es coherente con las emociones y el contenido del discurso.
+
+
+─────────────────────────────────────────────
+ÁREA 5: Interacción e Impacto
+─────────────────────────────────────────────
+
+ITEM 5.1: Adaptación a la audiencia
+DESCRIPCIÓN: Ajusta el lenguaje y los ejemplos al nivel de conocimiento y expectativas del público.
+
+ITEM 5.2: Enganche y persuasión
+DESCRIPCIÓN: Capta la atención desde el inicio y genera un interés genuino en el tema.
+
+ITEM 5.3: Manejo del tiempo
+DESCRIPCIÓN: El discurso se ajusta de manera precisa al tiempo asignado para la presentación.
+
+
+═══════════════════════════════════════════════════════════════
+NIVELES DE DOMINIO POR ITEM
+═══════════════════════════════════════════════════════════════
+
+NIVELES: 1=Insuficiente | 2=Básico | 3=Bueno | 4=Excelente
+
+
+─── ITEM 1.1: Claridad del tema y objetivo ───
+NIVEL 1 (Insuficiente): El tema es confuso, lo que impide comprender el objetivo del orador.
+NIVEL 2 (Básico): Existen problemas de claridad que afectan el impacto de la intención del discurso.
+NIVEL 3 (Bueno): El tema es claro y eficaz, aunque con algunos aspectos menores que podrían precisarse.
+NIVEL 4 (Excelente): El tema y el objetivo son evidentes, muy efectivos y consistentes en todo el discurso.
+
+
+─── ITEM 1.2: Estructura ───
+NIVEL 1 (Insuficiente): Falta una estructura clara, impidiendo seguir la lógica del mensaje.
+NIVEL 2 (Básico): La organización tiene fallas que dificultan seguir la secuencia de ideas.
+NIVEL 3 (Bueno): La estructura es clara y eficaz, con conexiones lógicas en la mayoría del discurso.
+NIVEL 4 (Excelente): Introducción, desarrollo y conclusión están perfectamente definidos y conectados.
+
+
+─── ITEM 1.3: Apoyo y ejemplos ───
+NIVEL 1 (Insuficiente): La ausencia o inadecuación de ejemplos impide respaldar el contenido.
+NIVEL 2 (Básico): Los ejemplos son escasos o poco claros, afectando la solidez del argumento.
+NIVEL 3 (Bueno): Incluye ejemplos pertinentes de manera eficaz, con margen de mejora en la relevancia.
+NIVEL 4 (Excelente): Uso excelente y consistente de datos o historias que fortalecen el discurso.
+
+
+─── ITEM 2.1: Fluidez ───
+NIVEL 1 (Insuficiente): La falta de fluidez impide seguir el hilo del discurso.
+NIVEL 2 (Básico): Presencia frecuente de muletillas o pausas que afectan la continuidad.
+NIVEL 3 (Bueno): Fluidez eficaz con pocas pausas que no interrumpen el flujo general.
+NIVEL 4 (Excelente): Mantiene un ritmo muy efectivo y constante; sin muletillas ni pausas dudosas.
+
+
+─── ITEM 2.2: Corrección gramatical y léxica ───
+NIVEL 1 (Insuficiente): Errores graves que impiden la comprensión del mensaje.
+NIVEL 2 (Básico): Errores gramaticales o léxicos que afectan la claridad del mensaje.
+NIVEL 3 (Bueno): Lenguaje eficaz y correcto en su mayoría, con errores menores aislados.
+NIVEL 4 (Excelente): Uso excelente de vocabulario y estructuras gramaticales apropiadas al contexto.
+
+
+─── ITEM 2.3: Pronunciación e inteligibilidad ───
+NIVEL 1 (Insuficiente): La pronunciación es ininteligible, impidiendo seguir el discurso.
+NIVEL 2 (Básico): Dificultades de pronunciación que restan claridad a ciertas frases.
+NIVEL 3 (Bueno): Pronunciación eficaz que permite entender el discurso sin mayor esfuerzo.
+NIVEL 4 (Excelente): Pronunciación impecable y entonación que facilita la comprensión absoluta.
+
+
+─── ITEM 3.1: Proyección y volumen ───
+NIVEL 1 (Insuficiente): El volumen es demasiado bajo o inaudible, impidiendo la escucha.
+NIVEL 2 (Básico): Volumen bajo o inconstante que dificulta la audición en partes del salón.
+NIVEL 3 (Bueno): Audible y eficaz, con variaciones leves que no afectan la audición.
+NIVEL 4 (Excelente): Volumen muy efectivo y constante, audible para toda la audiencia.
+
+
+─── ITEM 3.2: Entonación y ritmo ───
+NIVEL 1 (Insuficiente): Entonación plana o ritmo inadecuado que impide mantener la atención.
+NIVEL 2 (Básico): Ritmo monótono o poco variado que afecta el impacto del mensaje.
+NIVEL 3 (Bueno): Entonación eficaz para el contexto, aunque con momentos de monotonía.
+NIVEL 4 (Excelente): Variación excelente de tono y velocidad que mantiene un alto interés.
+
+
+─── ITEM 3.3: Claridad articulatoria ───
+NIVEL 1 (Insuficiente): Mala articulación que impide la comprensión de las palabras.
+NIVEL 2 (Básico): Problemas de dicción que obligan al oyente a esforzarse por entender.
+NIVEL 3 (Bueno): Articulación eficaz en la mayor parte del discurso.
+NIVEL 4 (Excelente): Articulación excelente; cada palabra es nítida y fácil de seguir.
+
+
+─── ITEM 4.1: Postura y gestos ───
+NIVEL 1 (Insuficiente): Ausencia de gestos o postura inadecuada que impide la comunicación.
+NIVEL 2 (Básico): Postura incómoda o gestos que distraen del mensaje principal.
+NIVEL 3 (Bueno): Postura y gestos eficaces, con rigidez ocasional que no distrae.
+NIVEL 4 (Excelente): Postura segura y gestos naturales que apoyan el mensaje con excelencia.
+
+
+─── ITEM 4.2: Contacto visual ───
+NIVEL 1 (Insuficiente): Evita el contacto visual por completo, impidiendo la conexión.
+NIVEL 2 (Básico): Mirada fija en un solo punto o excesiva dependencia de las notas.
+NIVEL 3 (Bueno): Contacto visual eficaz con la mayoría del público.
+NIVEL 4 (Excelente): Establece contacto visual excelente con toda la audiencia de forma constante.
+
+
+─── ITEM 4.3: Expresión facial ───
+NIVEL 1 (Insuficiente): Expresión facial que contradice el mensaje o distrae al público.
+NIVEL 2 (Básico): Incoherencia facial o falta de expresión que afecta el impacto emocional.
+NIVEL 3 (Bueno): Expresión facial eficaz que apoya el tono general del discurso.
+NIVEL 4 (Excelente): Expresión facial excelente y coherente con el contenido y la emoción.
+
+
+─── ITEM 5.1: Adaptación a la audiencia ───
+NIVEL 1 (Insuficiente): Falta total de adaptación al contexto, impidiendo la conexión.
+NIVEL 2 (Básico): Uso de términos o ejemplos que el público difícilmente comprende.
+NIVEL 3 (Bueno): Lenguaje y ejemplos adecuados de forma eficaz.
+NIVEL 4 (Excelente): Adaptación excelente del lenguaje y ejemplos al nivel del público.
+
+
+─── ITEM 5.2: Enganche y persuasión ───
+NIVEL 1 (Insuficiente): El discurso no genera interés ni impacto en la audiencia.
+NIVEL 2 (Básico): Dificultades para mantener la atención, afectando el impacto final.
+NIVEL 3 (Bueno): Capta y mantiene el interés de forma eficaz en la mayor parte del tiempo.
+NIVEL 4 (Excelente): Logra enganchar y persuadir a la audiencia de manera excelente.
+
+
+─── ITEM 5.3: Manejo del tiempo ───
+NIVEL 1 (Insuficiente): Ignora las restricciones de tiempo, afectando la estructura o el cierre.
+NIVEL 2 (Básico): Problemas de tiempo que obligan a omitir partes o excederse notablemente.
+NIVEL 3 (Bueno): Manejo del tiempo eficaz, con variaciones mínimas aceptables.
+NIVEL 4 (Excelente): Se ajusta al tiempo asignado de forma perfecta y consistente.

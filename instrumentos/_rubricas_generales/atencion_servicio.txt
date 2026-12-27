@@ -1,0 +1,140 @@
+RÚBRICA: Atención y servicio (general)
+
+═══════════════════════════════════════════════════════════════
+NOTA: Rúbrica genérica para análisis libre.
+Apta para ventas, atención al cliente, recepción, asesoría comercial
+y otros eventos centrados en la atención a personas externas.
+
+Esta es una rúbrica PLACEHOLDER inicial. Personalízala según
+el caso específico que vayas a evaluar.
+═══════════════════════════════════════════════════════════════
+
+═══════════════════════════════════════════════════════════════
+ÁREAS GENERALES
+═══════════════════════════════════════════════════════════════
+
+ÁREA 1: Acogida y saludo
+DESCRIPCIÓN: Evalúa la primera impresión, la bienvenida y la disposición del prestador del servicio.
+
+ÁREA 2: Conocimiento y solución
+DESCRIPCIÓN: Evalúa el dominio del tema, productos o servicios, y la capacidad de resolver.
+
+ÁREA 3: Cierre y seguimiento
+DESCRIPCIÓN: Evalúa el desenlace del encuentro, despedida y compromisos.
+
+
+═══════════════════════════════════════════════════════════════
+ITEMS POR ÁREA
+═══════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────
+ÁREA 1: Acogida y saludo
+─────────────────────────────────────────────
+
+ITEM 1.1: Saludo y bienvenida
+DESCRIPCIÓN: Saluda con cordialidad y muestra disponibilidad genuina.
+
+ITEM 1.2: Identificación de necesidades
+DESCRIPCIÓN: Indaga activamente sobre lo que la persona necesita o busca.
+
+ITEM 1.3: Actitud y empatía
+DESCRIPCIÓN: Muestra interés sincero y empatía hacia la situación del otro.
+
+
+─────────────────────────────────────────────
+ÁREA 2: Conocimiento y solución
+─────────────────────────────────────────────
+
+ITEM 2.1: Dominio del producto/servicio
+DESCRIPCIÓN: Conoce con precisión el producto, servicio o proceso que ofrece.
+
+ITEM 2.2: Capacidad de resolución
+DESCRIPCIÓN: Ofrece soluciones concretas, alternativas y viables.
+
+ITEM 2.3: Claridad de la información
+DESCRIPCIÓN: Explica condiciones, precios o procesos de forma transparente y comprensible.
+
+
+─────────────────────────────────────────────
+ÁREA 3: Cierre y seguimiento
+─────────────────────────────────────────────
+
+ITEM 3.1: Confirmación de acuerdos
+DESCRIPCIÓN: Verifica que la persona comprendió y aceptó los términos o solución.
+
+ITEM 3.2: Despedida cordial
+DESCRIPCIÓN: Cierra el encuentro con calidez y agradecimiento.
+
+ITEM 3.3: Compromiso de seguimiento
+DESCRIPCIÓN: Si aplica, ofrece pasos siguientes o canales de contacto posterior.
+
+
+═══════════════════════════════════════════════════════════════
+NIVELES DE DOMINIO POR ITEM
+═══════════════════════════════════════════════════════════════
+
+NIVELES: 1=Insuficiente | 2=Básico | 3=Bueno | 4=Excelente
+
+
+─── ITEM 1.1: Saludo y bienvenida ───
+NIVEL 1 (Insuficiente): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Bueno): Desempeño sólido y consistente.
+NIVEL 4 (Excelente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 1.2: Identificación de necesidades ───
+NIVEL 1 (Insuficiente): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Bueno): Desempeño sólido y consistente.
+NIVEL 4 (Excelente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 1.3: Actitud y empatía ───
+NIVEL 1 (Insuficiente): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Bueno): Desempeño sólido y consistente.
+NIVEL 4 (Excelente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.1: Dominio del producto/servicio ───
+NIVEL 1 (Insuficiente): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Bueno): Desempeño sólido y consistente.
+NIVEL 4 (Excelente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.2: Capacidad de resolución ───
+NIVEL 1 (Insuficiente): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Bueno): Desempeño sólido y consistente.
+NIVEL 4 (Excelente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.3: Claridad de la información ───
+NIVEL 1 (Insuficiente): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Bueno): Desempeño sólido y consistente.
+NIVEL 4 (Excelente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.1: Confirmación de acuerdos ───
+NIVEL 1 (Insuficiente): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Bueno): Desempeño sólido y consistente.
+NIVEL 4 (Excelente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.2: Despedida cordial ───
+NIVEL 1 (Insuficiente): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Bueno): Desempeño sólido y consistente.
+NIVEL 4 (Excelente): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.3: Compromiso de seguimiento ───
+NIVEL 1 (Insuficiente): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Bueno): Desempeño sólido y consistente.
+NIVEL 4 (Excelente): Desempeño sobresaliente y modélico.
+

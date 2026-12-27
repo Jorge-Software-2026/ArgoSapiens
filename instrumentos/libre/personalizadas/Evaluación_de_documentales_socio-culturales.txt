@@ -1,0 +1,209 @@
+RÚBRICA: Evaluación de documentales socio-culturales
+
+===============================================================
+ÁREAS GENERALES
+===============================================================
+
+ÁREA 1: Narrativa
+DESCRIPCIÓN: Coherencia y estructura de la narración
+
+ÁREA 2: Investigación
+DESCRIPCIÓN: Profundidad e integridad del contenido investigado
+
+ÁREA 3: Estilismo
+DESCRIPCIÓN: Uso de técnicas visuales y sonoras para transmitir el contexto cultural o social
+
+ÁREA 4: Interpretación
+DESCRIPCIÓN: 
+
+
+===============================================================
+ITEMS POR ÁREA
+===============================================================
+
+---------------------------------------------
+ÁREA 1: Narrativa
+---------------------------------------------
+
+ITEM 1.1: Fluidez narrativa
+DESCRIPCIÓN: La facilidad con que el documental fluye de una escena a otra sin interrupciones o saltos temporales innecesarios.
+
+ITEM 1.2: Coherencia temática
+DESCRIPCIÓN: La consistencia en el tema central del documental, asegurando que todas las partes se relacionen y contribuyan al propósito general.
+
+ITEM 1.3: Construcción de atmósfera
+DESCRIPCIÓN: La capacidad para crear un ambiente o sensación que refleje la cultura o contexto social explorado por el documental.
+
+ITEM 1.4: Uso efectivo del diálogo
+DESCRIPCIÓN: La selección y presentación de diálogos que aporten información valiosa, profundicen en los temas o ilustren las experiencias de los participantes
+
+
+---------------------------------------------
+ÁREA 2: Investigación
+---------------------------------------------
+
+ITEM 2.1: Amplitud de la investigación
+DESCRIPCIÓN: La extensión y profundidad con que el documental aborda los aspectos sociales y culturales investigados.
+
+ITEM 2.2: Fuentes primarias utilizadas
+DESCRIPCIÓN: La cantidad y relevancia de fuentes primarias consultadas para la elaboración del documental.
+
+ITEM 2.3: Consistencia de la información
+DESCRIPCIÓN: La coherencia y precisión con que se presentan los datos e informaciones en el documental.
+
+ITEM 2.4: Ética de la investigación
+DESCRIPCIÓN: El respeto y cuidado con que se manejan las tradiciones, costumbres y perspectivas de la comunidad estudiada en el documental.
+
+
+---------------------------------------------
+ÁREA 3: Estilismo
+---------------------------------------------
+
+ITEM 3.1: Uso de la iluminación
+DESCRIPCIÓN: Calidad y efectividad del uso de la iluminación para resaltar los elementos culturales o sociales
+
+ITEM 3.2: Selección de la música
+DESCRIPCIÓN: Adecuación y relevancia de la música en el contexto cultural o social presentado
+
+ITEM 3.3: Estilismo visual
+DESCRIPCIÓN: Consistencia y precisión del estilismo visual para reflejar la cultura o sociedad retratada
+
+ITEM 3.4: Uso de los efectos visuales
+DESCRIPCIÓN: Efectividad y relevancia de los efectos visuales en el transmisión del contexto cultural o social
+
+
+---------------------------------------------
+ÁREA 4: Interpretación
+---------------------------------------------
+
+ITEM 4.1: Claridad del argumento
+DESCRIPCIÓN: La claridad con la que el documental presenta su argumento principal y cómo este se desarrolla a lo largo de la pieza.
+
+ITEM 4.2: Consistencia en el tono
+DESCRIPCIÓN: La coherencia del tono utilizado por el director para transmitir la intención del documental, desde el inicio hasta el final.
+
+ITEM 4.3: Narración
+DESCRIPCIÓN: Evalúa la calidad y efectividad de la narración utilizada para guiar al público a través del contenido del documental.
+
+ITEM 4.4: Interpretación subyacente en el montaje
+DESCRIPCIÓN: La manera en que el montaje visual y audiovisual refleja interpretaciones más profundo sobre los temas sociales y culturales presentados.
+
+
+===============================================================
+NIVELES DE DOMINIO POR ITEM
+===============================================================
+
+NIVELES: 1=Inicial | 2=Básico | 3=Competente | 4=Destacado
+
+
+--- ITEM 1.1: Fluidez narrativa ---
+NIVEL 1 (Inicial): Las transiciones entre escenas son abruptas y poco lógicas, lo que dificulta la comprensión del flujo de la historia.
+NIVEL 2 (Básico): Se presentan transiciones básicas pero con saltos temporales que pueden interrumpir el ritmo narrativo.
+NIVEL 3 (Competente): Las transiciones son fluidas y lógicas, aunque aún puede haber algunos saltos temporales menores que afectan levemente la cohesión de la narrativa.
+NIVEL 4 (Destacado): La fluidez narrativa es excepcional, con transiciones suaves y naturales que mantienen un ritmo constante y una cohesión perfecta entre las escenas sin interrupciones innecesarias
+
+
+--- ITEM 1.2: Coherencia temática ---
+NIVEL 1 (Inicial): El documental muestra varios temas sin una clara conexión entre ellos, lo que resulta en una falta de coherencia temática.
+NIVEL 2 (Básico): Se intenta establecer un tema central pero las partes del documental no se relacionan estrechamente entre sí, causando inconsistencias.
+NIVEL 3 (Competente): El documental tiene un tema principal que se mantiene a lo largo de la producción, aunque algunas secuencias pueden parecer menos relevantes al propósito general.
+NIVEL 4 (Destacado): El documental presenta una coherencia temática fuerte y consistente, donde cada parte contribuye claramente al desarrollo del tema central sin desviaciones innecesarias
+
+
+--- ITEM 1.3: Construcción de atmósfera ---
+NIVEL 1 (Inicial): El documental carece de una atmósfera coherente y no refleja adecuadamente el contexto social o cultural explorado.
+NIVEL 2 (Básico): Se intenta crear un ambiente que se relaciona con el tema, pero la consistencia es irregular y los elementos visuales e informativos son poco efectivos.
+NIVEL 3 (Competente): El documental presenta una atmósfera coherente que refleja parcialmente el contexto social o cultural. Los elementos visuales y narrativos contribuyen de manera moderada a la transmisión del mensaje.
+NIVEL 4 (Destacado): El documental construye una atmósfera poderosa que perfectamente refleja el contexto social o cultural explorado. Los elementos visuales e informativos son consistentes y efectivamente complementan la narrativa para transmitir el mensaje con gran impacto emocional y cognitivo
+
+
+--- ITEM 1.4: Uso efectivo del diálogo ---
+NIVEL 1 (Inicial): El uso del diálogo es escaso y no contribuye significativamente al desarrollo de la narrativa o a la comprensión de los temas abordados.
+NIVEL 2 (Básico): Se incluyen diálogos que son relevantes para el tema, pero su selección y presentación son limitadas y no profundizan en las experiencias o perspectivas de los participantes.
+NIVEL 3 (Competente): El diálogo se utiliza efectivamente para ilustrar la experiencia de los participantes y contribuye a la comprensión del contexto social y cultural, aunque no siempre esté perfectamente integrado en la narrativa.
+NIVEL 4 (Destacado): Los diálogos son seleccionados y presentados con gran efectividad, profundizando significativamente en los temas y experiencias de los participantes. Contribuyen de manera crucial a la transmisión del contexto social y cultural del documental.
+
+
+--- ITEM 2.1: Amplitud de la investigación ---
+NIVEL 1 (Inicial): El documental muestra solo breves menciones de aspectos sociales y culturales sin profundizar en ellos.
+NIVEL 2 (Básico): Se presentan algunos elementos culturales y sociales, pero con una cobertura superficial e incoherente.
+NIVEL 3 (Competente): El documental aborda varios aspectos de la cultura y la sociedad, aunque no siempre en un orden lógico o cohesivo.
+NIVEL 4 (Destacado): Se realiza una investigación exhaustiva que explora diversos aspectos sociales y culturales de manera coherente y detallada, proporcionando una comprensión profunda del tema
+
+
+--- ITEM 2.2: Fuentes primarias utilizadas ---
+NIVEL 1 (Inicial): El documental no menciona fuentes primarias utilizadas o solo hace una mención superficial.
+NIVEL 2 (Básico): Se identifican algunas fuentes primarias, pero su relevancia y cantidad son limitadas.
+NIVEL 3 (Competente): Se utilizan varias fuentes primarias relevantes, aunque no se explique en profundidad su importancia o contribución al documental.
+NIVEL 4 (Destacado): Se identifican y explican detalladamente múltiples fuentes primarias de alta relevancia, demostrando un profundo conocimiento y una fuerte integración con el contenido del documental
+
+
+--- ITEM 2.3: Consistencia de la información ---
+NIVEL 1 (Inicial): El documental presenta datos y información sin una estructura clara o lógica, lo que dificulta la comprensión del tema.
+NIVEL 2 (Básico): Se presentan datos e informaciones de manera desordenada pero con cierta coherencia temática, aunque pueden contener errores menores de precisión.
+NIVEL 3 (Competente): El documental mantiene una estructura lógica y coherente en la presentación de datos e informaciones, con un nivel aceptable de precisión y relevancia al tema.
+NIVEL 4 (Destacado): Se presenta información de manera clara, precisa y bien organizada, reflejando una comprensión profunda del tema y una interpretación sólida que contribuye significativamente a la transmisión del contexto social y cultural explorado.
+
+
+--- ITEM 2.4: Ética de la investigación ---
+NIVEL 1 (Inicial): El documental muestra signos de falta de respeto hacia la comunidad estudiada, utilizando imágenes o testimonios sin consentimiento explícito.
+NIVEL 2 (Básico): Se incluyen entrevistas y escenas que parecen haber sido filmadas con el consentimiento informado, pero no se evidencia un enfoque cuidadoso para preservar las tradiciones y costumbres de la comunidad.
+NIVEL 3 (Competente): El documental muestra una comprensión adecuada de los aspectos culturales y sociales de la comunidad, utilizando un lenguaje respetuoso y evitando generalizaciones o estereotipos negativos.
+NIVEL 4 (Destacado): El documental destaca por su ética de investigación, incorporando directamente a la comunidad en el proceso creativo, asegurándose de que sus perspectivas sean representadas con precisión y respeto, y colaborando para garantizar que las tradiciones no se distorsionen o se trivialicen en el contenido final.
+
+
+--- ITEM 3.1: Uso de la iluminación ---
+NIVEL 1 (Inicial): La iluminación es escasa y generalmente no se utiliza de manera estratégica para resaltar elementos culturales o sociales.
+NIVEL 2 (Básico): Se intenta utilizar la iluminación para destacar algunos elementos clave, pero sin una coherencia o planificación clara.
+NIVEL 3 (Competente): La iluminación se utiliza de manera efectiva para resaltar los aspectos culturales y sociales del documental, aunque puede haber momentos donde la iluminación no sea perfecta.
+NIVEL 4 (Destacado): La iluminación es utilizada con maestría para resaltar de manera efectiva todos los elementos culturales y sociales, creando un ambiente visual coherente y atractivo que mejora significativamente la transmisión del contexto del documental.
+
+
+--- ITEM 3.2: Selección de la música ---
+NIVEL 1 (Inicial): La selección de la música no está claramente relacionada con el contexto cultural o social presentado; la elección es aleatoria y no contribuye significativamente al mensaje del documental.
+NIVEL 2 (Básico): La música seleccionada tiene una ligera relación con el contexto cultural o social, pero esta conexión no es fuerte ni coherente a lo largo del documental; la elección de la música puede ser ocasional y no siempre adecuada.
+NIVEL 3 (Competente): La música seleccionada tiene una relación moderadamente clara con el contexto cultural o social presentado; la elección es coherente en partes del documental, pero hay momentos donde la música podría ser mejor adaptada al contenido.
+NIVEL 4 (Destacado): La selección de la música está perfectamente integrada con el contexto cultural o social presentado; cada pieza musical es cuidadosamente elegida y contribuye de manera significativa a la narración y al tono del documental, creando una experiencia inmersiva para el espectador
+
+
+--- ITEM 3.3: Estilismo visual ---
+NIVEL 1 (Inicial): El estilismo visual es inconsistente y no refleja adecuadamente la cultura o sociedad retratada.
+NIVEL 2 (Básico): Se intenta reflejar la cultura o sociedad, pero el estilismo visual es superficial y no transmite con precisión los aspectos culturales o sociales.
+NIVEL 3 (Competente): El estilismo visual es coherente y refleja de manera adecuada la cultura o sociedad retratada, aunque puede haber algunas áreas donde el detalle podría mejorar.
+NIVEL 4 (Destacado): El estilismo visual es excepcionalmente consistente y preciso, transmitiendo con maestría los aspectos culturales o sociales de la comunidad retratada, lo que contribuye significativamente a la comprensión del contexto presentado en el documental.
+
+
+--- ITEM 3.4: Uso de los efectos visuales ---
+NIVEL 1 (Inicial): El uso de efectos visuales es escaso y generalmente no contribuye significativamente al contenido del documental. Los efectos son básicos y a menudo desaprovechados.
+NIVEL 2 (Básico): Se utilizan algunos efectos visuales simples que complementan el contenido básico del documental. Estos efectos son adecuados pero no sobresalen ni profundizan en el tema explorado.
+NIVEL 3 (Competente): Los efectos visuales son utilizados de manera efectiva para ilustrar y complementar la narrativa. Son relevantes y ayudan a transmitir el contexto cultural o social del documental sin ser excesivos.
+NIVEL 4 (Destacado): Los efectos visuales son innovadores, creativos y profundamente integrados en la narrativa. Contribuyen de manera significativa al entendimiento del contexto cultural o social, mejorando considerablemente la experiencia visual y emocional del espectador.
+
+
+--- ITEM 4.1: Claridad del argumento ---
+NIVEL 1 (Inicial): El argumento es confuso y no se desarrolla claramente a lo largo del documental; la narrativa es desordenada e incoherente.
+NIVEL 2 (Básico): Hay un intento de presentar un argumento principal, pero este no está bien estructurado y se pierde a lo largo del documental; los temas son introducidos de manera desorganizada.
+NIVEL 3 (Competente): El argumento es presentado de manera clara aunque puede haber algunos momentos donde la coherencia se ve interrumpida; el desarrollo del tema es lógico pero no siempre fluido.
+NIVEL 4 (Destacado): El argumento es presentado con claridad y coherencia a lo largo de toda la pieza; la narrativa fluye de manera natural y los temas se desarrollan de manera lógica e interconectada, proporcionando una experiencia de visualización fluida y satisfactoria para el espectador.
+
+
+--- ITEM 4.2: Consistencia en el tono ---
+NIVEL 1 (Inicial): El tono del documental cambia frecuentemente y a menudo no se mantiene coherente a lo largo de la historia.
+NIVEL 2 (Básico): Se intenta mantener un tono generalmente consistente, pero hay momentos donde el tono puede variar sin una razón clara o lógica.
+NIVEL 3 (Competente): El tono es coherente y se mantiene consistentemente a lo largo del documental, aunque puede haber pequeñas fluctuaciones que no alteren significativamente la narrativa principal.
+NIVEL 4 (Destacado): El tono es altamente consistente y coherente en todo el documental. El director ha logrado mantener una línea narrativa clara y efectiva que refuerza la intención del documental sin interrupciones o cambios innecesarios de tono.
+
+
+--- ITEM 4.3: Narración ---
+NIVEL 1 (Inicial): La narración es escasa o inexistente, lo que dificulta seguir el flujo del documental.
+NIVEL 2 (Básico): Hay una narración mínima que proporciona información básica, pero no se integra bien con el contenido visual.
+NIVEL 3 (Competente): La narración es coherente y complementa eficazmente el contenido visual, ayudando a mantener la atención del público y facilitar su comprensión.
+NIVEL 4 (Destacado): La narración es fluida, emocionalmente resonante y profundamente integrada con el contenido visual. Ayuda a transmitir el contexto cultural/social de manera efectiva y mantendrá al público enganchado hasta el final del documental.
+
+
+--- ITEM 4.4: Interpretación subyacente en el montaje ---
+NIVEL 1 (Inicial): El montaje visual y audiovisual es básico, sin una interpretación clara o profunda de los temas sociales y culturales. Los elementos visuales y sonoros se utilizan de manera superficial.
+NIVEL 2 (Básico): Se intenta presentar una interpretación básica de los temas, pero esta no es muy profunda o compleja. El montaje muestra algunas conexiones entre el audiovisual y los temas sociales y culturales, aunque de manera limitada.
+NIVEL 3 (Competente): El montaje visual y audiovisual refleja una interpretación más profunda y compleja de los temas. Se establecen conexiones significativas entre el contenido presentado y las interpretaciones subyacentes, aunque aún puede haber algunas áreas donde la profundidad podría mejorar.
+NIVEL 4 (Destacado): El montaje visual y audiovisual demuestra una interpretación excepcionalmente profunda y compleja de los temas sociales y culturales. Se establecen conexiones innovadoras e inspiradoras entre el contenido presentado y las interpretaciones subyacentes, reflejando un alto nivel de comprensión y análisis
+

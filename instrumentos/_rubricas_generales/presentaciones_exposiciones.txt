@@ -1,0 +1,139 @@
+RÚBRICA: Presentaciones y exposiciones (general)
+
+═══════════════════════════════════════════════════════════════
+NOTA: Rúbrica genérica para análisis libre.
+Apta para charlas, ponencias, defensas de tesis, conferencias,
+pitches y presentaciones académicas o profesionales.
+
+Esta es una rúbrica PLACEHOLDER inicial. Personalízala según
+el caso específico que vayas a evaluar.
+═══════════════════════════════════════════════════════════════
+
+═══════════════════════════════════════════════════════════════
+ÁREAS GENERALES
+═══════════════════════════════════════════════════════════════
+
+ÁREA 1: Contenido y estructura
+DESCRIPCIÓN: Evalúa la calidad, organización y profundidad del contenido presentado.
+
+ÁREA 2: Habilidades expresivas
+DESCRIPCIÓN: Evalúa la voz, dicción, expresividad y manejo del lenguaje corporal.
+
+ÁREA 3: Apoyos visuales y conexión con audiencia
+DESCRIPCIÓN: Evalúa el uso de recursos visuales y el manejo de la relación con quienes escuchan.
+
+
+═══════════════════════════════════════════════════════════════
+ITEMS POR ÁREA
+═══════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────
+ÁREA 1: Contenido y estructura
+─────────────────────────────────────────────
+
+ITEM 1.1: Claridad del objetivo
+DESCRIPCIÓN: El objetivo de la presentación se comunica de forma clara desde el inicio.
+
+ITEM 1.2: Organización del contenido
+DESCRIPCIÓN: Las ideas están organizadas lógicamente con introducción, desarrollo y conclusión.
+
+ITEM 1.3: Profundidad y rigor
+DESCRIPCIÓN: El contenido es preciso, sustentado y apropiado para el nivel de la audiencia.
+
+
+─────────────────────────────────────────────
+ÁREA 2: Habilidades expresivas
+─────────────────────────────────────────────
+
+ITEM 2.1: Proyección vocal y dicción
+DESCRIPCIÓN: Volumen, entonación y articulación son adecuados y agradables al oído.
+
+ITEM 2.2: Fluidez y ritmo
+DESCRIPCIÓN: Habla con fluidez, sin muletillas excesivas ni pausas incómodas.
+
+ITEM 2.3: Lenguaje corporal
+DESCRIPCIÓN: Postura, gestos y movimiento refuerzan el mensaje sin distraer.
+
+
+─────────────────────────────────────────────
+ÁREA 3: Apoyos visuales y conexión con audiencia
+─────────────────────────────────────────────
+
+ITEM 3.1: Calidad de apoyos visuales
+DESCRIPCIÓN: Diapositivas, materiales y recursos visuales son claros, legibles y pertinentes.
+
+ITEM 3.2: Contacto con la audiencia
+DESCRIPCIÓN: Mantiene contacto visual con distintos sectores de la audiencia.
+
+ITEM 3.3: Manejo de preguntas e interacción
+DESCRIPCIÓN: Responde con seguridad, claridad y respeto a las intervenciones de la audiencia.
+
+
+═══════════════════════════════════════════════════════════════
+NIVELES DE DOMINIO POR ITEM
+═══════════════════════════════════════════════════════════════
+
+NIVELES: 1=Insuficiente | 2=Básico | 3=Bueno | 4=Excelente
+
+
+─── ITEM 1.1: Claridad del objetivo ───
+NIVEL 1 (Insuficiente): No se identifica el objetivo de la presentación.
+NIVEL 2 (Básico): El objetivo se intuye pero no se explicita.
+NIVEL 3 (Bueno): El objetivo se comunica con claridad.
+NIVEL 4 (Excelente): El objetivo se enuncia de forma memorable y se reafirma a lo largo.
+
+
+─── ITEM 1.2: Organización del contenido ───
+NIVEL 1 (Insuficiente): Contenido desorganizado, sin estructura visible.
+NIVEL 2 (Básico): Estructura mínima con algunos saltos.
+NIVEL 3 (Bueno): Estructura clara con secciones bien diferenciadas.
+NIVEL 4 (Excelente): Estructura impecable con transiciones fluidas y memorables.
+
+
+─── ITEM 1.3: Profundidad y rigor ───
+NIVEL 1 (Insuficiente): Contenido superficial o con errores notorios.
+NIVEL 2 (Básico): Contenido correcto pero superficial.
+NIVEL 3 (Bueno): Contenido sólido con buen nivel de profundidad.
+NIVEL 4 (Excelente): Contenido riguroso, profundo y con valor agregado.
+
+
+─── ITEM 2.1: Proyección vocal y dicción ───
+NIVEL 1 (Insuficiente): Voz inaudible o monótona, dicción deficiente.
+NIVEL 2 (Básico): Voz audible pero con poca variación tonal.
+NIVEL 3 (Bueno): Voz clara con buena entonación y dicción.
+NIVEL 4 (Excelente): Voz expresiva que cautiva y mantiene atención.
+
+
+─── ITEM 2.2: Fluidez y ritmo ───
+NIVEL 1 (Insuficiente): Muchas muletillas, pausas largas o ritmo errático.
+NIVEL 2 (Básico): Fluidez aceptable con algunas muletillas.
+NIVEL 3 (Bueno): Fluidez consistente con ritmo apropiado.
+NIVEL 4 (Excelente): Fluidez impecable, ritmo variado y estratégico.
+
+
+─── ITEM 2.3: Lenguaje corporal ───
+NIVEL 1 (Insuficiente): Postura rígida, sin movimiento o con gestos distractores.
+NIVEL 2 (Básico): Lenguaje corporal limitado pero correcto.
+NIVEL 3 (Bueno): Gestos y movimientos refuerzan el mensaje.
+NIVEL 4 (Excelente): Lenguaje corporal expresivo y estratégico.
+
+
+─── ITEM 3.1: Calidad de apoyos visuales ───
+NIVEL 1 (Insuficiente): Apoyos ausentes, ilegibles o irrelevantes.
+NIVEL 2 (Básico): Apoyos correctos pero con limitaciones visuales.
+NIVEL 3 (Bueno): Apoyos claros, legibles y pertinentes.
+NIVEL 4 (Excelente): Apoyos visuales sobresalientes que potencian el mensaje.
+
+
+─── ITEM 3.2: Contacto con la audiencia ───
+NIVEL 1 (Insuficiente): Mira solo a las notas o a un punto fijo.
+NIVEL 2 (Básico): Contacto visual ocasional con la audiencia.
+NIVEL 3 (Bueno): Contacto visual distribuido con la audiencia.
+NIVEL 4 (Excelente): Conexión visual constante y estratégica con toda la audiencia.
+
+
+─── ITEM 3.3: Manejo de preguntas e interacción ───
+NIVEL 1 (Insuficiente): No maneja bien preguntas o las evita.
+NIVEL 2 (Básico): Responde con dudas o de forma incompleta.
+NIVEL 3 (Bueno): Responde con seguridad y claridad.
+NIVEL 4 (Excelente): Maneja preguntas con maestría, profundizando y enriqueciendo.

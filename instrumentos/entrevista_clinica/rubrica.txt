@@ -1,0 +1,82 @@
+RÚBRICA: Rúbrica básica de entrevista clínica (placeholder)
+
+═══════════════════════════════════════════════════════════════
+ÁREAS GENERALES
+═══════════════════════════════════════════════════════════════
+
+ÁREA 1: Comunicación con el paciente
+DESCRIPCIÓN: Evalúa la calidad de la comunicación verbal y no verbal del profesional con el paciente durante la entrevista.
+
+ÁREA 2: Anamnesis y exploración clínica
+DESCRIPCIÓN: Evalúa la capacidad del profesional para obtener información clínica relevante de forma sistemática y estructurada.
+
+
+═══════════════════════════════════════════════════════════════
+ITEMS POR ÁREA
+═══════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────
+ÁREA 1: Comunicación con el paciente
+─────────────────────────────────────────────
+
+ITEM 1.1: Saludo y presentación
+DESCRIPCIÓN: El profesional se presenta, saluda al paciente y explica el propósito de la entrevista.
+
+ITEM 1.2: Escucha activa
+DESCRIPCIÓN: El profesional muestra atención plena, evita interrupciones innecesarias y refleja comprensión.
+
+
+─────────────────────────────────────────────
+ÁREA 2: Anamnesis y exploración clínica
+─────────────────────────────────────────────
+
+ITEM 2.1: Estructuración de la anamnesis
+DESCRIPCIÓN: El profesional explora antecedentes y motivo de consulta de manera ordenada.
+
+ITEM 2.2: Preguntas abiertas y cerradas
+DESCRIPCIÓN: Uso adecuado de preguntas abiertas para explorar y cerradas para precisar información.
+
+
+═══════════════════════════════════════════════════════════════
+NIVELES DE DOMINIO POR ITEM
+═══════════════════════════════════════════════════════════════
+
+NIVELES: 1=Inicial | 2=Básico | 3=Competente | 4=Destacado
+
+
+─── ITEM 1.1: Saludo y presentación ───
+NIVEL 1 (Inicial): No se presenta o lo hace de forma confusa, sin contextualizar la entrevista.
+NIVEL 2 (Básico): Saluda pero no se presenta completamente o no explica el propósito.
+NIVEL 3 (Competente): Se presenta de forma adecuada, saluda y explica el motivo de la entrevista.
+NIVEL 4 (Destacado): Crea un ambiente de confianza desde el inicio con presentación clara, cálida y profesional.
+
+
+─── ITEM 1.2: Escucha activa ───
+NIVEL 1 (Inicial): Interrumpe constantemente, muestra desatención o desinterés.
+NIVEL 2 (Básico): Escucha de forma intermitente, con interrupciones que afectan la fluidez.
+NIVEL 3 (Competente): Escucha con atención, parafrasea cuando es necesario y respeta los turnos.
+NIVEL 4 (Destacado): Demuestra escucha empática, valida emociones y favorece que el paciente se exprese.
+
+
+─── ITEM 2.1: Estructuración de la anamnesis ───
+NIVEL 1 (Inicial): La anamnesis es desordenada y omite áreas importantes.
+NIVEL 2 (Básico): Cubre áreas básicas pero con saltos lógicos o duplicaciones.
+NIVEL 3 (Competente): Explora de forma estructurada antecedentes, motivo de consulta y síntomas asociados.
+NIVEL 4 (Destacado): Sigue una secuencia lógica integradora con hipótesis diagnósticas que orientan la exploración.
+
+
+─── ITEM 2.2: Preguntas abiertas y cerradas ───
+NIVEL 1 (Inicial): Solo utiliza preguntas cerradas o únicamente abiertas, sin balance.
+NIVEL 2 (Básico): Mezcla ambos tipos pero con poca intención clínica.
+NIVEL 3 (Competente): Usa preguntas abiertas para explorar y cerradas para precisar de forma intencional.
+NIVEL 4 (Destacado): Alterna magistralmente ambos tipos para profundizar progresivamente en el caso.
+
+
+═══════════════════════════════════════════════════════════════
+NOTA: Esta es una rúbrica PLACEHOLDER de ejemplo, con solo 2 áreas
+y 2 ítems por área. Servirá para probar el flujo del módulo de
+entrevista clínica. Una rúbrica completa basada en literatura
+(p.ej. Calgary-Cambridge, MAAS-Global) puede tener 5-8 áreas con
+3-6 ítems cada una. El usuario puede cargar la suya con
+'cargar_rubrica.py'.
+═══════════════════════════════════════════════════════════════

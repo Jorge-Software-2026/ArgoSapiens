@@ -1,0 +1,140 @@
+RÚBRICA: Liderazgo y facilitación grupal (general)
+
+═══════════════════════════════════════════════════════════════
+NOTA: Rúbrica genérica para análisis libre.
+Apta para talleres, juntas, dinámicas grupales, capacitaciones
+y otros eventos donde alguien guía o facilita a un grupo.
+
+Esta es una rúbrica PLACEHOLDER inicial. Personalízala según
+el caso específico que vayas a evaluar.
+═══════════════════════════════════════════════════════════════
+
+═══════════════════════════════════════════════════════════════
+ÁREAS GENERALES
+═══════════════════════════════════════════════════════════════
+
+ÁREA 1: Apertura y encuadre
+DESCRIPCIÓN: Evalúa cómo se inicia la sesión, se establecen objetivos y se genera clima.
+
+ÁREA 2: Conducción y dinámicas
+DESCRIPCIÓN: Evalúa la habilidad para conducir actividades, mantener foco y gestionar al grupo.
+
+ÁREA 3: Síntesis y cierre
+DESCRIPCIÓN: Evalúa el cierre de la sesión, conclusiones y acuerdos finales.
+
+
+═══════════════════════════════════════════════════════════════
+ITEMS POR ÁREA
+═══════════════════════════════════════════════════════════════
+
+─────────────────────────────────────────────
+ÁREA 1: Apertura y encuadre
+─────────────────────────────────────────────
+
+ITEM 1.1: Establecimiento del propósito
+DESCRIPCIÓN: Comunica con claridad el objetivo y la agenda de la sesión.
+
+ITEM 1.2: Creación de clima de trabajo
+DESCRIPCIÓN: Genera un ambiente seguro, respetuoso y productivo.
+
+ITEM 1.3: Reglas y acuerdos iniciales
+DESCRIPCIÓN: Establece o recuerda normas de participación cuando es necesario.
+
+
+─────────────────────────────────────────────
+ÁREA 2: Conducción y dinámicas
+─────────────────────────────────────────────
+
+ITEM 2.1: Manejo del tiempo
+DESCRIPCIÓN: Distribuye el tiempo entre actividades y respeta los plazos previstos.
+
+ITEM 2.2: Activación de la participación
+DESCRIPCIÓN: Invita a participar a distintos miembros, no solo a los más visibles.
+
+ITEM 2.3: Gestión de conflictos y diferencias
+DESCRIPCIÓN: Aborda desacuerdos con respeto sin evitar temas difíciles.
+
+
+─────────────────────────────────────────────
+ÁREA 3: Síntesis y cierre
+─────────────────────────────────────────────
+
+ITEM 3.1: Síntesis de aportes
+DESCRIPCIÓN: Resume los puntos clave y los acuerdos alcanzados.
+
+ITEM 3.2: Validación con el grupo
+DESCRIPCIÓN: Verifica que el grupo se siente representado en las conclusiones.
+
+ITEM 3.3: Definición de próximos pasos
+DESCRIPCIÓN: Cierra con compromisos claros, plazos y responsables si aplica.
+
+
+═══════════════════════════════════════════════════════════════
+NIVELES DE DOMINIO POR ITEM
+═══════════════════════════════════════════════════════════════
+
+NIVELES: 1=Inicial | 2=Básico | 3=Competente | 4=Destacado
+
+
+─── ITEM 1.1: Establecimiento del propósito ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Destacado): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 1.2: Creación de clima de trabajo ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Destacado): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 1.3: Reglas y acuerdos iniciales ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Destacado): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.1: Manejo del tiempo ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Destacado): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.2: Activación de la participación ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Destacado): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 2.3: Gestión de conflictos y diferencias ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Destacado): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.1: Síntesis de aportes ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Destacado): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.2: Validación con el grupo ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Destacado): Desempeño sobresaliente y modélico.
+
+
+─── ITEM 3.3: Definición de próximos pasos ───
+NIVEL 1 (Inicial): Desempeño básico o insuficiente en este aspecto.
+NIVEL 2 (Básico): Desempeño aceptable con áreas claras de mejora.
+NIVEL 3 (Competente): Desempeño sólido y consistente.
+NIVEL 4 (Destacado): Desempeño sobresaliente y modélico.
+
